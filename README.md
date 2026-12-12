@@ -26,3 +26,5 @@ The goal of NETMON is to develop an independent network monitoring and diagnosti
 Project Status: In Development
 Platform: Windows
 Category: Desktop Software / Network Monitoring
+
+# [DOWNLOAD ARCHIVE (ZIP)](https://github.com/tortsous/netmon/releases/download/v0.1-alpha/NetworkMonitorGitTortsous.zip)

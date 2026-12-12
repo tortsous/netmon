@@ -27,4 +27,4 @@ Project Status: In Development
 Platform: Windows
 Category: Desktop Software / Network Monitoring
 
-# [DOWNLOAD ARCHIVE (ZIP)](https://github.com/tortsous/netmon/releases/download/v0.1-alpha/NetworkMonitorGitTortsous.zip)
+# [executable file (ZIP)](https://github.com/tortsous/netmon/releases/download/v0.1-alpha/NetworkMonitorGitTortsous.zip)
